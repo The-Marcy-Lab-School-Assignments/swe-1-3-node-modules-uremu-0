@@ -2,4 +2,20 @@ const onlyOne = () => {
   return 'I stand alone.';
 };
 
-module.exports = onlyOne;
+const anotherFunction = () => {
+  return "No, you don't.";
+};
+
+export { onlyOne, anotherFunction };
+
+
+
+// define with arrow functions
+const anotherFunction = () => {
+  console.log("Hello from anotherFunction!");
+};
+
+const onlyOne = () => {
+  console.log("Hello from onlyOne!");
+};
+export { anotherFunction, onlyOne };
