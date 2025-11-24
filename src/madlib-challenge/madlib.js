@@ -1,17 +1,17 @@
 const madlib = (profession, name, verb, pet, storyContinues) => {
-    console.log(`There once was a ${profession} named ${name}.`);
-    console.log(`Every day, ${name} would practice ${verb} with their pet${pet} by their side.`);
+    let story = `There once was a ${profession} named ${name}.\n`;
+    story += `Every day, ${name} would practice ${verb} with their pet ${pet} by their side.\n`;
 
     if (storyContinues) {
-        console.log(`Suddenly, ${name} discovered a hidden talent that no one knew about, and everything changed!`);
+        story += `Suddenly, ${name} discovered a hidden talent that no one knew about, and everything changed!\n`;
     } else {
-        console.log(`${name} continued their days peacefully, always practicing ${verb} with their pet ${pet}.`);
+        story += `${name} continued their days peacefully, always practicing ${verb} with their pet ${pet}.\n`;
     }
 
-    console.log('The end.');
+    story += 'The end.';
+
+    return story;
 };
 
-
-// This module exports a single value, a "default export"
-
-module.exports = madlib; 
+// Default export
+module.exports = madlib;

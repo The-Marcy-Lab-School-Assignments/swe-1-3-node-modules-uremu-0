@@ -10,15 +10,16 @@ const madlib = require('./madlib.js');
 
 // TODO: Replace the hardcoded values with prompt calls
 const main = () => {
-  const profession = 'Wizard';
-  const name = 'Harry';
-  const verb = 'magic spells';
-  const pet = 'owl';
+  const profession = prompt('Choose a profession: ');
+  const name = prompt('Choose a name: ');
+  const verb = prompt('Choose a verb: ');
+  const pet = prompt('Choose a pet: ');
 
   const storyContinuesResponse = prompt('Choose whether the story continues. Y or N: ');
-  const storyContinues = storyContinuesResponse.trim().toUpperCase() === 'Y';
+  const storyContinues = storyContinuesResponse.toUpperCase() === 'Y';
 
-  madlib(profession, name, verb, pet, storyContinues);
+  const story = madlib(profession, name, verb, pet, storyContinues);
+  console.log(story);
 };
 
 main();
